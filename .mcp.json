@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "linux-jedi": {
+      "type": "http",
+      "url": "http://127.0.0.1:3000/mcp/linux-jedi",
+      "headers": {
+        "Authorization": "Bearer ${LINUX_JEDI_OPERATOR_TOKEN}"
+      }
+    }
+  }
+}

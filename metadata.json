@@ -1,0 +1,13 @@
+{
+  "name": "4. SI Linux_JEDI_zdalnie",
+  "description": "System linux Jedi zdalnie przez hybrydę Mcp i ssh",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API",
+    "OPERATOR_AUTHENTICATED_DIAGNOSTICS",
+    "READ_ONLY_LINUX_JEDI_MCP",
+    "FULLSCREEN_NOVNC_VM_DESKTOP",
+    "ZERO_AI_LOCKDOWN",
+    "NO_BACKGROUND_TASKS"
+  ]
+}
